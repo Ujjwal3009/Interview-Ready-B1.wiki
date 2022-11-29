@@ -10,3 +10,4 @@ Merge two sorted array using extra space ->   https://ide.geeksforgeeks.org/6fbc
 
 Two sum sorted array  ->  https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/solutions/2860479/two-pointer-solution/
  
+reverse a string - https://leetcode.com/problems/reverse-string/solutions/2860500/two-pointer/
