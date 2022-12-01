@@ -24,4 +24,18 @@ Maimum Ones - https://leetcode.com/problems/max-consecutive-ones/
 
  diff arrray = https://leetcode.com/problems/k-diff-pairs-in-an-array/
 
+======================recursion==================================
+
+Example code = https://ide.geeksforgeeks.org/e019dc08-d68c-485b-845e-2d729f27b073
+
+G.F series = https://practice.geeksforgeeks.org/problems/gf-series3535/1?page=1&difficulty[]=-2&difficulty[]=-1&category[]=Recursion&sortBy=submissions
+
+Print 1 - N without loops -> https://practice.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1?page=1&difficulty[]=-2&difficulty[]=-1&category[]=Recursion&sortBy=submissions
+
+Print 1- N -> https://practice.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1?page=1&difficulty[]=-2&difficulty[]=-1&category[]=Recursion&sortBy=submissions
+
+
+
+
+
 
