@@ -2,7 +2,7 @@ https://ide.geeksforgeeks.org/e6241938-f587-42f6-b1a5-3f03532b0461
 
 
 Aggressive cows 
-
+`
 public class AggressiveCows 
 { 
    boolean isPossible(ArrayList<Integer> stalls,int k,int mid)
@@ -52,4 +52,4 @@ public class AggressiveCows
        return ans;
    }
  
-///////////////////
+///////////////////`
